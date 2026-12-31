@@ -1,0 +1,35 @@
+﻿# Secrets & local env
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+secrets.h
+
+# Dependencies & builds
+node_modules/
+dist/
+build/
+.next/
+target/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large archives / media / local DBs
+*.zip
+*.tar.gz
+*.db
+*.db-wal
+*.db-shm
+*.bak
+backups/
+*.mp4
+*.log
+.DS_Store
+Thumbs.db
+
+history.jsonl
+
