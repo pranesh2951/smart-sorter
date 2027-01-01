@@ -1,0 +1,37 @@
+﻿{"dst":"","op":"delete","src":"C:\\Projects\\Web_And_Telemetry\\Open Telemetry - Copy","ts":"2027-01-01T10:52:20.7215744+05:30"}
+{"dst":"","op":"delete","src":"C:\\Projects\\Hackathons\\Adthiya hackathon\\cloudflare-dashboard.zip","ts":"2027-01-01T10:52:20.9280367+05:30"}
+{"dst":"","op":"delete","src":"C:\\Projects\\Web_And_Telemetry\\frontend\\Frontend.zip","ts":"2027-01-01T10:52:20.9439744+05:30"}
+{"dst":"","op":"delete","src":"C:\\Users\\prane\\Downloads\\_Review_Duplicates","ts":"2027-01-01T10:52:20.9631866+05:30"}
+{"dst":"","op":"delete","src":"C:\\Open Telemetry","ts":"2027-01-01T10:52:20.9919036+05:30"}
+{"dst":"","op":"delete","src":"C:\\Projects\\AI_Agents\\vince\\target\\debug","ts":"2027-01-01T10:52:29.4728231+05:30"}
+{"dst":"C:\\Projects\\_Reference\\JARVIS-v1.7.3","op":"move_dir","src":"C:\\Projects\\AI_Agents\\JARVIS-v1.7.3","ts":"2027-01-01T10:52:29.5118840+05:30"}
+{"dst":"C:\\Projects\\_Reference\\freefall","op":"move_dir","src":"C:\\Projects\\Archive_Review\\New folder\\freefall","ts":"2027-01-01T10:52:29.5256784+05:30"}
+{"dst":"C:\\Projects\\Hackathons\\RainGuard_Hardware_Demo","op":"move_dir","src":"C:\\Projects\\Archive_Review\\ravi","ts":"2027-01-01T10:52:29.5404420+05:30"}
+{"dst":"C:\\Projects\\Hackathons\\RainGuard_OneDrive_Archive","op":"move_dir","src":"C:\\Users\\prane\\Documents\\HackwithAdithya","ts":"2027-01-01T10:52:29.5617704+05:30"}
+{"dst":"C:\\Projects\\Hackathons\\Nasa_Space_Apps_Astronaut_Health","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Nasa_space_challenge_Hackathon","ts":"2027-01-01T10:52:29.5744771+05:30"}
+{"dst":"C:\\Projects\\Hackathons\\TN_Police_Hackathon_Cyber_AI","op":"move_dir","src":"C:\\Users\\prane\\Documents\\TN_police_hackathon","ts":"2027-01-01T10:52:29.5892251+05:30"}
+{"dst":"C:\\Projects\\Web_And_Telemetry\\portfolio-ops-console","op":"move_dir","src":"C:\\Users\\prane\\Documents\\personalportfolioweb","ts":"2027-01-01T10:52:29.6011541+05:30"}
+{"dst":"C:\\Projects\\Web_And_Telemetry\\neuraforgeed_vf","op":"move_dir","src":"C:\\Users\\prane\\Desktop\\neuraforgeed_vf","ts":"2027-01-01T10:52:29.6174181+05:30"}
+{"dst":"C:\\Projects\\_Archive\\VEELAVAN_Old_OneDrive_Copy","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Game_development","ts":"2027-01-01T10:52:29.6394013+05:30"}
+{"dst":"C:\\Projects\\Learning_And_Mini_Projects\\Arduino","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Arduino","ts":"2027-01-01T10:52:29.6523150+05:30"}
+{"dst":"C:\\Projects\\Learning_And_Mini_Projects\\Scratch_Projects","op":"move_dir","src":"C:\\Users\\prane\\Documents\\scratch assets","ts":"2027-01-01T10:52:29.6653529+05:30"}
+{"dst":"C:\\Projects\\Learning_And_Mini_Projects\\AI_market_researcher_agent","op":"move_dir","src":"C:\\Users\\prane\\Documents\\example projects\\AI_market_researcher_agent","ts":"2027-01-01T10:52:29.7101023+05:30"}
+{"dst":"C:\\Projects\\Learning_And_Mini_Projects\\ai-chatbot","op":"move_dir","src":"C:\\Users\\prane\\Documents\\AI\\ai chatbot","ts":"2027-01-01T10:52:29.7218438+05:30"}
+{"dst":"C:\\Projects\\Learning_And_Mini_Projects\\resume-analyzer-cpp","op":"move_dir","src":"C:\\Users\\prane\\Documents\\AI\\resume analyzer","ts":"2027-01-01T10:52:29.7395256+05:30"}
+{"dst":"C:\\Projects\\_Archive\\vince_old_onedrive_copy","op":"move_dir","src":"C:\\Users\\prane\\Documents\\AI\\vince","ts":"2027-01-01T10:52:29.7663991+05:30"}
+{"dst":"","op":"rmdir_empty","src":"C:\\Users\\prane\\Documents\\example projects","ts":"2027-01-01T10:52:29.7904386+05:30"}
+{"dst":"","op":"rmdir_empty","src":"C:\\Users\\prane\\Documents\\AI\\ai NLP","ts":"2027-01-01T10:52:29.8019819+05:30"}
+{"dst":"","op":"rmdir_empty","src":"C:\\Users\\prane\\Documents\\Cowork","ts":"2027-01-01T10:52:29.8195280+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\sem1Mathsnotes-1","op":"move_dir","src":"C:\\Users\\prane\\Documents\\sem1Mathsnotes-1","ts":"2027-01-01T10:52:29.8452600+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\foc","op":"move_dir","src":"C:\\Users\\prane\\Documents\\foc","ts":"2027-01-01T10:52:29.8552294+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\Robotics","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Robotics","ts":"2027-01-01T10:52:29.9030122+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\Science project","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Science project","ts":"2027-01-01T10:52:29.9215718+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\seminar","op":"move_dir","src":"C:\\Users\\prane\\Documents\\seminar","ts":"2027-01-01T10:52:29.9358019+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\HTML cheetsheet","op":"move_dir","src":"C:\\Users\\prane\\Documents\\HTML cheetsheet","ts":"2027-01-01T10:52:29.9562306+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\college_manikandanmat","op":"move_dir","src":"C:\\Users\\prane\\Documents\\college_manikandanmat","ts":"2027-01-01T10:52:29.9729314+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Study_And_College\\Coding","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Coding","ts":"2027-01-01T10:52:30.0098730+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Personal_And_IDs\\Certificate","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Certificate","ts":"2027-01-01T10:52:30.0264433+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Personal_And_IDs\\IDs_And_Payments","op":"move_dir","src":"C:\\Users\\prane\\Documents\\Personal_IDs_And_Payments","ts":"2027-01-01T10:52:30.0479354+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Personal_And_IDs\\varatharaj_death_certificate_files","op":"move_dir","src":"C:\\Users\\prane\\Desktop\\varatharaj_death_certificate_files","ts":"2027-01-01T10:52:30.0749695+05:30"}
+{"dst":"C:\\Users\\prane\\Documents\\Books_And_PDFs\\AI_Books","op":"move_dir","src":"C:\\Users\\prane\\Documents\\AI\\AI PDF","ts":"2027-01-01T10:52:30.0888489+05:30"}
+{"dst":"C:\\Projects\\_Archive\\vince_old_onedrive.zip","op":"move_dir","src":"C:\\Users\\prane\\Documents\\AI\\vince.zip","ts":"2027-01-01T10:52:30.1079010+05:30"}
