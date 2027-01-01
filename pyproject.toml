@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-sorter"
+version = "1.0.0"
+description = "Undo-safe local AI-assisted file organizer with SHA-256 deduplication and sensitive-file isolation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rajaguru Pranesh" }]
+dependencies = []
+
+[project.scripts]
+smart-sorter = "smart_sorter:main"
+
+[tool.setuptools]
+py-modules = ["smart_sorter"]
